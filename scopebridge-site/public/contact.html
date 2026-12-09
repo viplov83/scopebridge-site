@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us — ScopeBridge Solutions</title>
+<meta name="description" content="Tell us what you want to achieve, whether you need a business analyst, project manager or a complete software solution.">
+<link rel="icon" href="/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img class="brand-mark" src="/logo-mark.svg" alt="" width="38" height="38">ScopeBridge Solutions</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/expertise">Expertise</a></li>
+      <li><a href="/approach">Our Approach</a></li>
+      <li><a href="/contact" aria-current="page">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero"><div class="wrap hero-grid"><div>
+    <span class="eyebrow">IT Consulting &amp; Software Development</span>
+    <h1>Let&rsquo;s discuss your project</h1>
+    <p class="lede">Tell us what you want to achieve, whether you need a business analyst, project manager or a complete software solution.</p>
+  </div><img class="visual-img" src="https://lh3.googleusercontent.com/d/1EQLk_8GfCZDE8O8XS0IMlXhTV8jN_BUL=w1200" alt="Two business leaders shaking hands after agreeing a partnership" loading="eager" decoding="async"></div></section>
+  <section class="section"><div class="wrap split">
+    <div>
+      <span class="eyebrow eyebrow--dark">Start a conversation</span>
+      <h2>Tell us about the business problem</h2>
+      <p>Share your company, business challenge, expected outcomes, timeline and preferred engagement model.</p>
+      <h3 style="margin-top:2rem">What happens next</h3>
+      <p>We review your requirements, discuss the scope and propose an appropriate engagement.</p>
+      <h3 style="margin-top:2rem">What to prepare</h3>
+      <p>A brief description of the business problem, current tools, desired outcome, target timeline and any known constraints. A detailed specification is not required for the first conversation.</p>
+      <p class="notice" style="margin-top:1.5rem"><strong>Privacy:</strong> Only share information needed for an initial discussion. Do not include passwords or confidential records.</p>
+    </div>
+    <div>
+      <form class="form" id="contact-form" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="service">Service</label><select id="service" name="service"><option>Business Analysis</option><option>Project Management</option><option>Software Development</option><option>Not sure yet</option></select></div>
+        <div class="field"><label for="description">Project description</label><textarea id="description" name="description" placeholder="Business problem, current tools, desired outcome, target timeline and any known constraints."></textarea></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <div><button class="btn btn--primary" type="submit">Send enquiry</button></div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-fallback" style="display:none;font-size:.9rem"><a id="mailto-link" href="#">Or email us directly</a></p>
+      </form>
+    </div>
+  </div></section>
+  </main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img class="footer-logo" src="/logo.svg" alt="ScopeBridge Solutions" width="210" height="211"></a>
+        <p style="margin-top:14px">Bridging Business and Technology</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="/about">About Us</a></li><li><a href="/services">Services</a></li><li><a href="/expertise">Expertise</a></li><li><a href="/approach">Our Approach</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="/contact">Start a conversation</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> ScopeBridge Solutions. All rights reserved.</span>
+      <span>Illustrative imagery. Not actual staff or client photographs.</span>
+    </div>
+  </div>
+</footer>
+<script src="/config.js"></script>
+<script src="/js/main.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
